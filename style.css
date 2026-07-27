@@ -1,0 +1,357 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eaeded;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    width: 100%;
+}
+
+.border {
+    border: 1.5px solid transparent;
+    padding: 5px 8px;
+    border-radius: 2px;
+}
+
+.border:hover {
+    border: 1.5px solid white;
+}
+
+.nav-logo img {
+    width: 100px;
+    height: auto;
+    display: block;
+}
+
+/* --- Search Bar Section --- */
+.nav-search {
+    display: flex;
+    flex: 1;
+    max-width: 800px;
+    height: 40px;
+    margin: 0 15px;
+    border-radius: 4px;
+    border: 3px solid transparent; /* सुरुवातीला पारदर्शक बॉर्डर */
+    transition: all 0.2s ease-in-out;
+}
+
+/* 🌟 Amazon Orange Glow Effect (क्लिक किंवा इनपुटवर फोकस झाल्यावर) */
+.nav-search:focus-within {
+    border: 3px solid #f3a847; /* Amazon चा सिग्नेचर ऑरेंज कलर */
+    box-shadow: 0 0 7px rgba(243, 168, 71, 0.8); /* ऑरेंज ग्लो इफेक्ट */
+}
+
+.search-select {
+    background-color: #f3f3f3;
+    width: 50px;
+    text-align: center;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-right: 1px solid #cdcdcd;
+    border-top-left-radius: 2px;
+    border-bottom-left-radius: 2px;
+}
+
+.search-input {
+    width: 100%;
+    font-size: 1rem;
+    padding-left: 10px;
+    border: none;
+    outline: none; /* ब्राउझरची डिफॉल्ट निळी आउटलाईन घालवण्यासाठी */
+}
+
+.search-icon {
+    width: 45px;
+    background-color: #febd69;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    color: #0f1111;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+}
+
+.search-icon:hover {
+    background-color: #f3a847;
+}
+
+/* --- Sign In & Cart --- */
+.nav-signin {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+}
+
+.signin-text p span {
+    font-size: 0.75rem;
+}
+
+.nav-second {
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.nav-cart {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* मुख्य पॅनल (Sub Panel) */
+.panel {
+    height: 40px;
+    background-color: #232f3e;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    padding: 0 15px;
+    font-size: 0.85rem;
+    width: 100%;
+}
+
+/* 'All' बटन */
+.panel-all {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 700;
+    cursor: pointer;
+    position: relative; /* यामुळे ड्रॉपडाऊन बरोबर खाली येईल */
+    padding: 8px 10px;
+}
+
+/* पॅनलमधील Cart ची स्टाईल */
+.panel-cart {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 700;
+    cursor: pointer;
+    color: white;
+}
+
+.cart-count {
+    color: #f08804;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+/* सुरुवातीला संपूर्ण लिस्ट Hidden राहण्यासाठी */
+.panel-options {
+    display: none;
+    position: absolute;
+    top: 100%; /* All च्या बरोबर खाली आणण्यासाठी */
+    left: 0;
+    background-color: #232f3e;
+    width: 220px;
+    flex-direction: column;
+    padding: 10px 0;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+}
+
+.panel-options a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: block;
+    font-weight: normal;
+}
+
+.panel-options a:hover {
+    background-color: #37475a;
+}
+
+/* 🌟 माउस 'All' वर गेल्यावर ड्रॉपडाऊन उघडेल */
+.panel-all:hover .panel-options {
+    display: flex;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    background-image: url("hero_image.jpg");
+    background-size: cover;
+    background-position: center top;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    width: 100%;
+}
+
+.hero-msg {
+    background-color: white;
+    color: black;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    width: 96%;
+    margin-bottom: 25px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+.hero-msg a {
+    color: #007185;
+    text-decoration: none;
+}
+
+/* --- Shop Section --- */
+.shop-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background-color: #e2e7e6;
+    padding: 20px 10px;
+    width: 100%;
+}
+
+.box {
+    height: 400px;
+    width: 23%;
+    min-width: 250px;
+    background-color: white;
+    padding: 20px 0 15px 0;
+    margin-top: 15px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.box-content {
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+.box-content h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.box-img {
+    height: 280px;
+    background-size: cover;
+    background-position: center;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.box-content p {
+    color: #007185;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+/* --- Footer --- */
+footer {
+    margin-top: 30px;
+    width: 100%;
+}
+
+.foot-panel1 {
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.foot-panel2 {
+    background-color: #222f3d;
+    color: white;
+    padding: 40px 0;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.foot-panel2 ul {
+    list-style: none;
+}
+
+.foot-panel2 p {
+    font-weight: bold;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+.foot-panel2 a {
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 8px;
+    color: #dddddd;
+    text-decoration: none;
+}
+
+.foot-panel2 a:hover {
+    text-decoration: underline;
+}
+
+.foot-panel3 {
+    background-color: #222f3d;
+    color: white;
+    border-top: 0.5px solid #485769;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    background-image: url("amazon_logo.png");
+    background-size: cover;
+    width: 100px;
+    height: 30px;
+}
+
+.foot-panel4 {
+    background-color: #0f1111;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.pages {
+    font-size: 0.75rem;
+    margin-bottom: 5px;
+}
+
+.pages a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.copyright {
+    font-size: 0.75rem;
+    color: #ccc;
+    margin-top: 5px;
+}
