@@ -47,14 +47,13 @@ body {
     height: 40px;
     margin: 0 15px;
     border-radius: 4px;
-    border: 3px solid transparent; /* सुरुवातीला पारदर्शक बॉर्डर */
+    border: 3px solid transparent;
     transition: all 0.2s ease-in-out;
 }
 
-/* 🌟 Amazon Orange Glow Effect (क्लिक किंवा इनपुटवर फोकस झाल्यावर) */
 .nav-search:focus-within {
-    border: 3px solid #f3a847; /* Amazon चा सिग्नेचर ऑरेंज कलर */
-    box-shadow: 0 0 7px rgba(243, 168, 71, 0.8); /* ऑरेंज ग्लो इफेक्ट */
+    border: 3px solid #f3a847; 
+    box-shadow: 0 0 7px rgba(243, 168, 71, 0.8); 
 }
 
 .search-select {
@@ -74,7 +73,7 @@ body {
     font-size: 1rem;
     padding-left: 10px;
     border: none;
-    outline: none; /* ब्राउझरची डिफॉल्ट निळी आउटलाईन घालवण्यासाठी */
+    outline: none; 
 }
 
 .search-icon {
@@ -123,7 +122,7 @@ body {
     cursor: pointer;
 }
 
-/* मुख्य पॅनल (Sub Panel) */
+
 .panel {
     height: 40px;
     background-color: #232f3e;
@@ -143,11 +142,11 @@ body {
     gap: 6px;
     font-weight: 700;
     cursor: pointer;
-    position: relative; /* यामुळे ड्रॉपडाऊन बरोबर खाली येईल */
+    position: relative; 
     padding: 8px 10px;
 }
 
-/* पॅनलमधील Cart ची स्टाईल */
+
 .panel-cart {
     display: flex;
     align-items: center;
@@ -163,11 +162,10 @@ body {
     font-weight: bold;
 }
 
-/* सुरुवातीला संपूर्ण लिस्ट Hidden राहण्यासाठी */
 .panel-options {
     display: none;
     position: absolute;
-    top: 100%; /* All च्या बरोबर खाली आणण्यासाठी */
+    top: 100%; 
     left: 0;
     background-color: #232f3e;
     width: 220px;
@@ -189,7 +187,7 @@ body {
     background-color: #37475a;
 }
 
-/* 🌟 माउस 'All' वर गेल्यावर ड्रॉपडाऊन उघडेल */
+
 .panel-all:hover .panel-options {
     display: flex;
 }
